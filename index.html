@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Quiz - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Online Quiz Website</h1>
+
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="result.html">Result</a>
+  </div>
+
+  <h2>Welcome</h2>
+  <p>This quiz has questions about HTML, CSS and JavaScript. Answer all the questions and see your score at the end.</p>
+
+  <div class="info">
+    <p>Topic: <b id="topic"></b></p>
+    <p>Difficulty level: <b id="level"></b></p>
+    <p>Total questions: <b id="total"></b></p>
+  </div>
+
+  <h3>Rules</h3>
+  <ul>
+    <li>Each question has 4 options and only one is correct.</li>
+    <li>You must select an option before going to the next question.</li>
+    <li>You can go back with the Previous button and change your answer before submitting.</li>
+    <li>Each correct answer gives 1 mark. No negative marking.</li>
+    <li>After submitting, you will see your score and the correct answers.</li>
+  </ul>
+
+  <a href="quiz.html"><button>Start Quiz</button></a>
+
+  <div class="footer">
+    <p id="footerTitle"></p>
+    <p>Instructions: Select an option, click Next, and click Submit on the last question.</p>
+  </div>
+
+  <script src="questions.js"></script>
+  <script>
+    document.getElementById("topic").innerText = quizTopic;
+    document.getElementById("level").innerText = quizLevel;
+    document.getElementById("total").innerText = questions.length;
+    document.getElementById("footerTitle").innerText = quizTitle;
+  </script>
+</body>
+</html>

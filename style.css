@@ -1,0 +1,67 @@
+/* Simple styling */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 10px;
+  background-color: white;
+  color: black;
+}
+
+h1, h2, h3 {
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation links */
+.nav {
+  border-bottom: 1px solid black;
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+}
+.nav a {
+  margin-right: 12px;
+}
+
+/* Topic and difficulty box */
+.info {
+  border: 1px solid black;
+  padding: 8px;
+  margin-bottom: 15px;
+}
+
+/* Options */
+.option {
+  display: block;
+  margin: 8px 0;
+  padding: 6px;
+  border: 1px solid gray;
+}
+
+button {
+  font-size: 16px;
+  padding: 6px 14px;
+  margin: 6px 6px 6px 0;
+}
+
+.error { color: red; }
+.right { color: green; }
+.wrong { color: red; }
+
+.review-item {
+  border: 1px solid gray;
+  padding: 8px;
+  margin: 10px 0;
+}
+
+/* Footer */
+.footer {
+  border-top: 1px solid black;
+  margin-top: 30px;
+  padding-top: 8px;
+  font-size: 14px;
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+}

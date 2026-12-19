@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Quiz - Result</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Online Quiz Website</h1>
+
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="result.html">Result</a>
+  </div>
+
+  <div class="info">
+    Topic: <b id="topic"></b> | Difficulty: <b id="level"></b>
+  </div>
+
+  <h2>Your Result</h2>
+  <div id="resultBox"></div>
+
+  <a href="quiz.html" onclick="restartQuiz()"><button>Restart Quiz</button></a>
+  <a href="index.html"><button>Back to Home</button></a>
+
+  <h2>Review Answers</h2>
+  <div id="reviewBox"></div>
+
+  <div class="footer">
+    <p id="footerTitle"></p>
+    <p>Instructions: Select an option, click Next, and click Submit on the last question.</p>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="result.js"></script>
+</body>
+</html>

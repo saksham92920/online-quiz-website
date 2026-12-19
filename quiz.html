@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Quiz - Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Online Quiz Website</h1>
+
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="result.html">Result</a>
+  </div>
+
+  <div class="info">
+    Topic: <b id="topic"></b> | Difficulty: <b id="level"></b>
+  </div>
+
+  <!-- Progress -->
+  <h3 id="qNumber"></h3>
+  <progress id="progressBar" value="0" max="10"></progress>
+  <p>Completed: <span id="doneCount">0</span> | Unanswered: <span id="unansweredCount"></span></p>
+
+  <hr>
+
+  <!-- Question and options come from quiz.js -->
+  <h3 id="questionText"></h3>
+  <div id="optionsBox"></div>
+
+  <p class="error" id="errorMsg"></p>
+
+  <button id="prevBtn" onclick="prevQuestion()">Previous</button>
+  <button id="nextBtn" onclick="nextQuestion()">Next</button>
+  <br>
+  <a href="index.html">Back to Home</a>
+
+  <div class="footer">
+    <p id="footerTitle"></p>
+    <p>Instructions: Select an option, click Next, and click Submit on the last question.</p>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>
